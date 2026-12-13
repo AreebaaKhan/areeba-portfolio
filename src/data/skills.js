@@ -37,6 +37,14 @@ export const skillGroups = [
     items: ["TensorFlow", "Keras", "CNNs", "Transfer Learning", "scikit-learn", "NumPy", "Pandas", "Matplotlib", "LangChain", "LangGraph", "Multi-Agent Systems", "LLM APIs"],
   },
   {
+    title: "Embedded Systems & FPGA",
+    items: [
+      "Embedded C", "Verilog HDL", "Vivado", "RTL Design", "Finite State Machines",
+      "Digital Signal Processing", "FIR Filters", "ATmega328P", "I2C", "USART",
+      "PWM", "Proteus 8", "Multisim", "MATLAB", "Microchip Studio",
+    ],
+  },
+  {
     title: "Frontend",
     items: ["React.js", "Next.js", "Tailwind CSS", "HTML", "CSS", "Streamlit"],
   },
@@ -47,10 +55,6 @@ export const skillGroups = [
   {
     title: "Tools and Systems",
     items: ["Linux", "Bash", "Shell Scripting", "Git", "Postman"],
-  },
-  {
-    title: "Hardware",
-    items: ["ATmega328P", "Proteus 8", "Multisim", "MATLAB", "Microchip Studio"],
   },
 ];
 
