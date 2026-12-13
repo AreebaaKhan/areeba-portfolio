@@ -9,20 +9,15 @@ export const metadata = {
 
 export default function ProjectsPage() {
   return (
-    <>
-      {/* <PageHeader
-        eyebrow="Portfolio"
-        title="Projects"
-        description="Backend systems, AI applications and data tools, with demo videos, screenshots and source code. Open any project to see what it does and how it was built."
-      /> */}
-    <PageHeader
+    <div className="mx-auto max-w-[88rem] px-5">
+      <PageHeader
         eyebrow="Portfolio"
         title="Projects"
         description="From backend systems to AI applications and data tools. Open any project to read the objective, the result and the tech behind it with a walkthrough to watch, visuals to browse and links to the work itself."
       />
-      <section className="mx-auto max-w-6xl px-5 pb-24">
+      <section className="pb-24">
         <ProjectFilter />
       </section>
-    </>
+    </div>
   );
 }

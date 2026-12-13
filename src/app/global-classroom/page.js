@@ -14,13 +14,13 @@ export const metadata = {
 
 export default function GlobalClassroomPage() {
   return (
-    <>
+    <div className="mx-auto max-w-4xl px-5">
       <PageHeader
         eyebrow="Stanford Code in Place"
         title="Global Classroom"
         description="Volunteer teaching and mentoring with Stanford's Code in Place, along with private tutoring in mathematics, physics and computer science."
       />
-      <section className="mx-auto max-w-4xl space-y-6 px-5 pb-24">
+      <section className="space-y-6 pb-24">
         {teaching.map((item, i) => (
           <Reveal key={item.role + item.program} delay={i * 0.05}>
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -74,6 +74,6 @@ export default function GlobalClassroomPage() {
           </Reveal>
         ))}
       </section>
-    </>
+    </div>
   );
 }

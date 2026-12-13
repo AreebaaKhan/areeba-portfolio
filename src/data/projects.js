@@ -88,7 +88,7 @@ export const projects = [
   },
   {
     slug: "flashroom",
-    title: "Flashroom",
+    title: "Flashroom Live Auction",
     subtitle: "Real-time auctions for limited stock",
     categories: ["Backend"],
     badge: "",
@@ -114,7 +114,7 @@ export const projects = [
   },
   {
     slug: "qabil",
-    title: "QABIL",
+    title: "QABIL AI",
     subtitle: "AI skill assessment platform",
     categories: ["AI & ML", "Backend"],
     badge: "GenAI Hackathon by HEC x PakAngels",

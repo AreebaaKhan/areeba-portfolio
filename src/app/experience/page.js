@@ -9,15 +9,15 @@ export const metadata = {
 
 export default function ExperiencePage() {
   return (
-    <>
+    <div className="mx-auto max-w-4xl px-5">
       <PageHeader
         eyebrow="Experience"
         title="Experience"
         description="Internships, virtual programs and project work, listed from the most recent."
       />
-      <section className="mx-auto max-w-4xl px-5 pb-24">
+      <section className="pb-24">
         <Timeline />
       </section>
-    </>
+    </div>
   );
 }

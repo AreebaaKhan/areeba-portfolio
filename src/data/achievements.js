@@ -1,9 +1,38 @@
 // Pics: public/images/achievements/suparco/ ya skkillo/ me rakho, phir yahan path likho,
 // jaise "/images/achievements/suparco/1.jpg". Jab tak paste nahi karti, placeholder dikhta hai.
 // certificate: Drive link. Khali ho to button chhup jata hai.
-// url (LinkedIn): post ki link. Khali ho to button chhup jata hai.
+// LinkedIn: use the matching achievement slug so its shortcut jumps to the right post.
 
 export const achievements = [
+  {
+    slug: "nasa-space-apps",
+    label: "Global Nominee",
+    title: "NASA International Space Apps Challenge 2026",
+    event: "Astra Vitals Core",
+    details:
+      "Our project advanced to global judging. Mashaal Ali and I built a prototype to help astronauts spot changes in their health when a reply from Earth could take minutes.",
+    tags: ["Space Health", "Anomaly Detection", "Data Visualization"],
+    bullets: [
+      "The dashboard tracks heart rate, blood pressure, blood sugar, temperature, sleep and mood against each astronaut's usual readings.",
+      "Trend charts and an interactive body map connect changes to spaceflight hazards. Alerts explain what changed and when to contact the flight surgeon.",
+      "Across 40 simulated 180-day Mars missions, our approach flagged changes 4.7 days earlier on average than fixed thresholds, but raised more false alarms on uneventful days. We used simulated data only.",
+    ],
+    images: [
+      "/images/achievements/nasa-space-apps/Global Nominee.png",
+      "/images/achievements/nasa-space-apps/WhatsApp Image 2026-12-11 at 12.36.17 PM.jpeg",
+      "/images/achievements/nasa-space-apps/1.png",
+      "/images/achievements/nasa-space-apps/2.png",
+      "/images/achievements/nasa-space-apps/5.png",
+      "/images/achievements/nasa-space-apps/6.png",
+      "/images/achievements/nasa-space-apps/3.png",
+      "/images/achievements/nasa-space-apps/4.png",
+    ],
+    links: [
+      { label: "Global Nominees", href: "https://www.spaceappschallenge.org/2026/awards/global-nominees/" },
+      { label: "Live App", href: "https://astravitalcore.vercel.app/" },
+      { label: "View on GitHub", href: "https://github.com/AreebaaKhan/astro-health-monitor/tree/light-ui" },
+    ],
+  },
   {
     slug: "suparco",
     label: "3rd Place",
@@ -51,11 +80,19 @@ export const achievements = [
 
 export const linkedinPosts = [
   {
+    slug: "nasa-space-apps",
+    title: "NASA Space Apps Challenge 2026 – Global Nominee",
+    note: "LinkedIn post",
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7537070293173891072/",
+  },
+  {
+    slug: "suparco",
     title: "SUPARCO World Space Week Competition",
     note: "LinkedIn post",
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7514387710636220416/", // PASTE LINKEDIN POST LINK HERE
   },
   {
+    slug: "skkillo",
     title: "Sync x Skkillo Challenge",
     note: "LinkedIn post",
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7507426975150436353/", // PASTE LINKEDIN POST LINK HERE
