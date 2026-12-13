@@ -5,15 +5,14 @@
 export const teaching = [
   {
     role: "Mentor",
-    program: "Code in Place Extended (CIPX)",
-    status: "In progress",
-    dates: "19 October 2026 to Present",
+    program: "Stanford Code in Place X (CIPX)",
+    status: "Completed",
+    dates: "12 October to 20 November 2026",
     bullets: [
-      "One-on-one teaching for students on course problems, assignments and general questions.",
-      "Reliable support on the course forum, answering students' questions about code and general queries.",
-      "Host office hours where students can get live help.",
+      "Volunteered as a mentor for Stanford's introductory programming course, helping learners work through assignments in live one-on-one sessions.",
+      "Answered programming questions on the course forum and hosted office hours for students who needed extra help.",
     ],
-    certificate: "",
+    certificate: "https://codeinplace.stanford.edu/cipx/certificate/l3sl4a",
   },
   {
     role: "Section Leader",

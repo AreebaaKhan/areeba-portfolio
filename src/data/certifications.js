@@ -7,6 +7,20 @@
 export const certifications = [
   {
     group: "professional",
+    title: "AWS Cloud Practitioner Essentials",
+    issuer: "Amazon Web Services via Coursera",
+    date: "Nov 2026",
+    expires: "",
+    badge: "",
+    bullets: [
+      "Completed an introductory course on AWS cloud computing, covering compute, storage and networking services.",
+      "Explored how AWS and its customers share security responsibilities and how usage affects cloud costs.",
+    ],
+    skills: ["AWS", "Cloud Computing", "Cloud Security", "Cloud Pricing"],
+    link: "https://coursera.org/verify/6OKTAT0BQMMM",
+  },
+  {
+    group: "professional",
     title: "Git and GitHub track",
     issuer: "DataCamp",
     date: "Oct 2026",
@@ -17,7 +31,7 @@ export const certifications = [
       "Covers branching, merge conflicts, remote repos, pull requests, GitHub Projects, Actions and security features.",
     ],
     skills: ["Git", "GitHub", "GitHub Actions", "Version Control"],
-    link: "https://drive.google.com/file/d/1EpcqRyC-JUxRwOKKpCw1d1fOjyIhg8wU/view", // PASTE CERTIFICATE LINK HERE
+    link: "https://drive.google.com/file/d/1obI3UzT60iGsNhenyvdCNrBMON7uDW7o/view", // PASTE CERTIFICATE LINK HERE
   },
   {
     group: "professional",
