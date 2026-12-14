@@ -41,6 +41,8 @@ async function ProjectContent({ params }) {
   const hasVideo = Boolean(project.driveId);
   const hasPics = Boolean(project.gallery?.length);
 
+  const hasBadges = project.badge || project.role || project.contribution;
+
   const mainImage =
     project.cover ||
     project.gallery?.[0] ||
@@ -60,10 +62,11 @@ async function ProjectContent({ params }) {
       </Link>
 
       <header className="mt-8">
-        {(project.badge || project.role) && (
+        {hasBadges && (
           <div className="mb-4 flex flex-wrap gap-2">
             {project.badge && <Badge>{project.badge}</Badge>}
             {project.role && <Badge>{project.role}</Badge>}
+            {project.contribution && <Badge>{project.contribution}</Badge>}
           </div>
         )}
 
@@ -75,7 +78,7 @@ async function ProjectContent({ params }) {
           {project.subtitle}
         </p>
 
-        <div className="mt-6 flex flex-wrap gap-2">
+        <div className="mt-6 flex flex-wrap items-center gap-2">
           {project.stack.map((tech) => (
             <span
               key={tech}
@@ -84,28 +87,19 @@ async function ProjectContent({ params }) {
               {tech}
             </span>
           ))}
+          {project.github && (
+            <Button href={project.github} size="compact">
+              <GithubIcon size={14} />
+              View on GitHub
+            </Button>
+          )}
+          {project.linkedin && (
+            <Button href={project.linkedin} variant="outline" size="compact">
+              <LinkedinIcon size={14} />
+              See on LinkedIn
+            </Button>
+          )}
         </div>
-
-        {(project.github || project.linkedin) && (
-          <div className="mt-6 flex flex-wrap gap-2">
-            {project.github && (
-              <Button href={project.github}>
-                <GithubIcon size={16} />
-                View on GitHub
-              </Button>
-            )}
-
-            {project.linkedin && (
-              <Button
-                href={project.linkedin}
-                variant="outline"
-              >
-                <LinkedinIcon size={16} />
-                See on LinkedIn
-              </Button>
-            )}
-          </div>
-        )}
       </header>
 
       {/* OBJECTIVE AND RESULT */}

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Award } from "lucide-react";
 import Badge from "@/components/ui/Badge";
 import Button from "@/components/ui/Button";
@@ -51,11 +52,30 @@ export default function CertCard({ cert }) {
         </div>
       )}
 
-      {cert.link && (
-        <div className="mt-auto pt-5">
-          <Button href={cert.link} variant="outline">
-            <Award size={16} /> View Certificate
-          </Button>
+      {(cert.link || cert.digitalBadge) && (
+        <div className="mt-auto flex flex-wrap items-center gap-4 pt-5">
+          {cert.link && (
+            <Button href={cert.link} variant="outline">
+              <Award size={16} /> View Certificate
+            </Button>
+          )}
+          {cert.digitalBadge && (
+            <a
+              href={cert.digitalBadge.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Verify ${cert.title} badge on Credly`}
+              className="shrink-0 rounded-lg"
+            >
+              <Image
+                src={cert.digitalBadge.image}
+                alt={`${cert.title} digital badge`}
+                width={192}
+                height={192}
+                className="h-24 w-24 object-cover"
+              />
+            </a>
+          )}
         </div>
       )}
     </div>

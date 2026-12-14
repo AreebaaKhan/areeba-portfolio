@@ -155,7 +155,7 @@ export const projects = [
       "Explore how filtering affects noisy speech. A Python dashboard lets users add noise, design a filter and compare the original, noisy and filtered audio through playback and spectrograms.",
     result:
       "Our team simulated a fixed-point FIR filter in Vivado. On a two-second synthetic speech clip, a 63-tap low-pass filter raised the signal-to-noise ratio from 10.57 to 14.39 dB. All 32,000 output samples matched the Python reference model exactly.",
-    github: "",
+    github: "https://github.com/AreebaaKhan/fpga-speech-cleaner",
     linkedin: "",
     driveId: "",
     cover: "/images/projects/fpga-speech-cleaner/WhatsApp Image 2026-11-18 at 9.40.10 PM (1).jpeg",
@@ -205,13 +205,14 @@ export const projects = [
     categories: ["Embedded"],
     badge: "",
     role: "Team Project",
+    contribution: "Core Developer",
     featured: false,
     stack: ["Verilog", "Vivado", "Nexys A7-100T", "Finite State Machines", "Icarus Verilog"],
     objective:
       "Build a memory game entirely in FPGA hardware. Players watch a sequence of LEDs and repeat it with directional buttons before time runs out. Each level adds one more step.",
     result:
       "Our team demonstrated the game on a Nexys A7 board. A seven-state controller manages playback, button input and scoring. A self-checking Verilog testbench verified all eight levels, the win state, incorrect inputs and timeouts.",
-    github: "",
+    github: "https://github.com/AreebaaKhan/fpga-led-memory-game",
     linkedin: "",
     driveId: "1vaw-53kK7VvKuMqYUVwWpyWr6vJelcUS",
     cover: "/images/projects/fpga-memory-game/Picture8.png",

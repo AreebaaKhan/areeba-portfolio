@@ -7,6 +7,23 @@
 export const certifications = [
   {
     group: "professional",
+    slug: "mckinsey-forward",
+    title: "McKinsey.org Forward Program",
+    issuer: "McKinsey.org",
+    date: "Dec 2026",
+    bullets: [
+      "Practiced breaking down complex problems, prioritizing key questions and presenting recommendations clearly.",
+      "Explored ways to adapt to change, build resilience and choose digital tools for everyday work.",
+    ],
+    skills: ["Problem Solving", "Communication", "Adaptability", "Resilience", "Digital Skills"],
+    link: "https://drive.google.com/file/d/1gCGPJOh15zJbGoxf20isnOsOARpFU2Ml/view?usp=sharing",
+    digitalBadge: {
+      image: "/images/logos/mckinsey-forward.png",
+      url: "https://www.credly.com/badges/9e815e2c-0fc6-4fcd-98cb-ddcdcbbfe090/public_url",
+    },
+  },
+  {
+    group: "professional",
     title: "AWS Cloud Practitioner Essentials",
     issuer: "Amazon Web Services via Coursera",
     date: "Nov 2026",
